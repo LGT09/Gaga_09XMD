@@ -1,0 +1,2 @@
+const { fetchInstagram } = require('../extra-features/tiktok');const fs=require('fs');
+module.exports={name:'instagram',description:'Download Instagram reel/post: .instagram <url>',async run({sock,from,msg,args}){const url=args[0];if(!url)return sock.sendMessage(from,{text:'Usage: .instagram <url>'},{quoted:msg});try{const out=await fetchInstagram(url);await sock.sendMessage(from,{video:fs.readFileSync(out),mimetype:'video/mp4'},{quoted:msg});try{fs.unlinkSync(out);}catch{} }catch(e){await sock.sendMessage(from,{text:'instagram error: '+e.message},{quoted:msg});}}};

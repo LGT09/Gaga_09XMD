@@ -1,0 +1,4 @@
+const youtubedl=require('youtube-dl-exec');const path=require('path');const fs=require('fs');const { tmpdir } = require('os');
+async function fetchTikTok(url){const out=path.join(tmpdir(),`gaga_tt_${Date.now()}.mp4`);await youtubedl(url,{output:out,format:'mp4',noWarnings:true,noCallHome:true}); if(!fs.existsSync(out)) throw new Error('Failed to fetch TikTok'); return out;}
+async function fetchInstagram(url){const out=path.join(tmpdir(),`gaga_ig_${Date.now()}.mp4`);await youtubedl(url,{output:out,format:'mp4',noWarnings:true,noCallHome:true}); if(!fs.existsSync(out)) throw new Error('Failed to fetch Instagram'); return out;}
+module.exports={fetchTikTok,fetchInstagram};

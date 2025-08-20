@@ -1,0 +1,1 @@
+module.exports={name:'xcmd7',description:'Placeholder command',async run({sock,from,msg}){await sock.sendMessage(from,{text:'xcmd7: Coming soon!\nChannel: https://whatsapp.com/channel/0029Vb6huGcJJhzUGbPbkN3W\nCreated by Lil Gaga Traxx09 © 2025 — Gaga is the King — Powered by Vincent Gaga a.k.a Lil Gaga Traxx09'},{quoted:msg});}};

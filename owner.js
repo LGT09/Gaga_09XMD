@@ -1,0 +1,1 @@
+module.exports={name:'owner',async run({sock,from,msg}){await sock.sendMessage(from,{text:'Here is my Daddy Vincent Ganiza a.k.a Lil Gaga Traxx09 with the phone number 263780078177, 263716857999'},{quoted:msg});}};

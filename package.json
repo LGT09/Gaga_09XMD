@@ -1,0 +1,33 @@
+{
+  "name": "Gaga09XMD",
+  "version": "2.0.0",
+  "description": "Gaga09 XMD WhatsApp bot (Render-ready) with 500 commands, downloaders, streaming, and control panel.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "web:pair": "node web/pair/server.js",
+    "web:control": "node web/control/server.js",
+    "pm2-start": "pm2 start ecosystem.config.js"
+  },
+  "dependencies": {
+    "@adiwajshing/baileys": "^4.0.0",
+    "axios": "^1.7.2",
+    "chalk": "^5.3.0",
+    "express": "^4.19.2",
+    "ffmpeg-static": "^5.2.0",
+    "fluent-ffmpeg": "^2.1.2",
+    "form-data": "^4.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "moment": "^2.30.1",
+    "pino": "^9.0.0",
+    "qrcode": "^1.5.3",
+    "qrcode-terminal": "^0.12.0",
+    "socket.io": "^4.7.5",
+    "youtube-dl-exec": "^2.5.7",
+    "ytdl-core": "^4.11.5"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
